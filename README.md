@@ -1,4 +1,18 @@
 # NDN Traffic Data Repository
+
+## Getting the data
+The trace files are available on request. Email [sshannigrahi@tntech.edu](mailto:sshannigrahi@tntech.edu) with the dates and nodes you need.
+
+[FILE_LIST.csv](FILE_LIST.csv) lists every file that can be requested, with its date, node, size and SHA-256 checksum.
+As of 2026-12-08 it has 20,123 files (149.6 GB) captured between 2023-04-19 and 2026-12-08.
+Captures made after 2025-11-19 are not in this repository.
+
+A few large captures from 2024-12-20 are split into parts (`.zst.00`, `.zst.01`, ...). Join the parts in order before decompressing.
+
+Please do not download the files through Git LFS. To clone the repository without them:
+
+    GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/tntech-ngin/ndn-traffic-traces.git
+
 This repository contains captured trace files of NDN traffic from wide-area [NDN testbed](https://named-data.net/ndn-testbed/) routers.
 As of this date, the repository contains traces from 4 NDN testbed routers, namely, `Washington University in St. Louis (WUSTL)`, `The University of Arizona`,
 `University of Memphis`, and `University of California, Los Angeles (UCLA)` everyday from `2023-04-19` to `2023-06-09` for a duration of 3 hours each day.
