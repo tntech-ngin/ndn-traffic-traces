@@ -1,0 +1,46 @@
+{
+  "upload_type": "dataset",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.13039/100000001::2126148"
+    }
+  ],
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "information-centric networking"
+  ],
+  "title": "NDN Traffic Traces Dataset: packet captures from the NDN testbed, 2023-2026",
+  "description": "Real Named Data Networking (NDN) traffic captured daily with ndntdump on routers of the global NDN testbed, from 2023-04-19 to 2026-12-08: 20,123 pcapng files compressed with Zstandard (149.6 GB), from sites in the United States, Brazil, Europe, India and Japan. The traces are too large for this record and are available on request from the NGIN Lab (https://tntech-ngin.net/datasets/ndn-traffic-traces/). This record holds the dataset description and FILE_LIST.csv, which lists every file with its date, node, size and SHA-256 checksum. Supported by NSF award 2126148.",
+  "license": "ODC-By-1.0",
+  "creators": [
+    {
+      "name": "Timilsina, Sankalpa",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Pesavento, Davide",
+      "affiliation": "National Institute of Standards and Technology"
+    },
+    {
+      "name": "Shi, Junxiao",
+      "affiliation": "National Institute of Standards and Technology"
+    },
+    {
+      "name": "Shannigrahi, Susmit",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Benmohamed, Lotfi",
+      "affiliation": "National Institute of Standards and Technology"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/3623565.3623707",
+      "relation": "isDocumentedBy",
+      "scheme": "doi"
+    }
+  ]
+}
